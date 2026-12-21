@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-12-22",
-  "notes": "Plain strings only. No regular expressions: the plugin builds any pattern itself with preg_quote(), so a crafted entry here cannot cause catastrophic backtracking on a client site.",
+  "notes": "Plain strings only. No regular expressions: the plugin builds any pattern itself with preg_quote(), so a crafted entry here cannot cause catastrophic backtracking on a client site. A marker ending in \"(\" is matched with optional whitespace before the bracket by GTP Security 3.0.0 and later; on older versions it matches the literal only, which is still correct.",
   "signatures": {
     "shell_names": [
       "about.php.suspected",
@@ -72,9 +72,9 @@
       "preg_replace('/.*e'"
     ],
     "obfuscation_markers": [
-      "eval",
-      "base64_decode",
-      "atob"
+      "eval(",
+      "base64_decode(",
+      "atob("
     ]
   }
 }
