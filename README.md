@@ -56,6 +56,51 @@ If no list has ever been fetched the scan reports **"not scanned — signatures
 unavailable"**, never "clean". A security check that fails silently is worse
 than one that is absent, because you would believe it.
 
+## hashes.json — the offline fallback
+
+The plugin fetches `signatures.json` live on every scan and keeps no copy. A
+GitHub outage, blocked egress or one timeout therefore left it with nothing
+to match on, and several checks read that as a clean site — one of them
+answered "appears safe" about a drop-in holding a packed shell. GTP Security
+3.202.0 and 3.204.0 made them say so instead of lying; 3.205.0 uses this file
+so they can keep working.
+
+`hashes.json` holds one SHA-256 digest per signature and no signature. It is
+generated from `signatures.json`:
+
+```sh
+python3 build-hashes.py            # write hashes.json
+python3 build-hashes.py --check    # fail if it is out of date
+```
+
+The generator refuses to write a file in which any signature appears
+verbatim.
+
+**Why a hash and not a cipher.** A cipher has to be reversible, so it ships a
+decoder, and an array of encoded literals fed through a decoder is the
+webshell idiom itself — that is what v2.73.0 did and why Wordfence flagged the
+plugin. A hash is one way: there is nothing to decode, and the plugin holds
+hex strings and a comparison loop, which is what any integrity checker
+contains.
+
+**Why it still matches anything.** The plugin does not need the plaintext. It
+takes candidate tokens out of the file it is scanning, hashes those, and tests
+membership — the scanned file supplies the plaintext. Because the token came
+from the file it can still be named in the finding, so an offline hit reads
+the same as a feed hit.
+
+**What it cannot cover.** Only exact tokens: 39 shell filenames, 19 function
+names, 3 markers. The six substring entries (`$_POST[`, `$_GET[`,
+`$_REQUEST[]`, `$_FILES[`, `\x` and one regex fragment) have no digest, and
+they are strings that appear in every WordPress plugin ever written, so
+leaving them in plain text costs nothing.
+
+**Keeping it current.** The plugin ships its own copy at
+`includes/gtp-sig-hashes.json`, so a signature change reaches the fleet
+through `signatures.json` immediately and through the fallback at the next
+plugin release. Being a release behind is expected: it is a fallback, not the
+source of truth.
+
 ## Changing signatures
 
 This file drives scanning on every site GTP manages. A bad edit means false

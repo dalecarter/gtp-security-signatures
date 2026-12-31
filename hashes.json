@@ -1,0 +1,89 @@
+{
+  "algo": "sha256",
+  "built_from": "2026-12-22",
+  "counts": {
+    "obfuscation_markers": {
+      "hashed": 3,
+      "not_hashable": 0
+    },
+    "php_suspicious": {
+      "hashed": 19,
+      "not_hashable": 6
+    },
+    "shell_names": {
+      "hashed": 39,
+      "not_hashable": 0
+    }
+  },
+  "hashes": {
+    "obfuscation_markers": [
+      "5de39e46acd1d297b1fe173ee509d04a5465a070ae7f3878f6b52b1e2ccd2721",
+      "70bbdb8d3e2148f8ef6e4e5b5e13c85e9783c12a29632777164326527df15582",
+      "a475ee49c7acce90b0c9124fcaaf388999e9ef2c94d490d52a855d24c2d97deb"
+    ],
+    "php_suspicious": [
+      "09ee638699b7090b06f82c729357137a8139b7894948ac8f9271c3e13c57d4d9",
+      "34f782243c0a387b1f66da90a5c18cba3608ec5657446a425c65c60d7229e79c",
+      "3f46f34ec93c269858c4a0a9634f595499c853a9d6d86cfd9e4ffa6b4e553d22",
+      "510cc97e1e80f3a8df8286d1a867c4fd0cf6258fdade9c26379f6365cebea273",
+      "5bd6af641d09363717eb67962f84e64271e432a63db27d1f95556e5e41dd39fd",
+      "5de39e46acd1d297b1fe173ee509d04a5465a070ae7f3878f6b52b1e2ccd2721",
+      "707b1a26d16e5eb35888f14fd0ef21096682118e6db41da21bd29ae921324af7",
+      "708d235e6dd5fa7acb8fd50d4e120d32f63585c3fe7b879ed04d9386defba34d",
+      "840beada82255add0e3a210cc5601f510ab1a97dfcd3a86cbd0d58deace02192",
+      "8417bb1319779d3e6e50922394abe92ac61dd1cf1f5395905a9f354b8d41a893",
+      "9b5a7cae314d2b8cd2eaf697d884c031a89a51693be10b5dea149e4c70995ae0",
+      "a475ee49c7acce90b0c9124fcaaf388999e9ef2c94d490d52a855d24c2d97deb",
+      "a5290202e2b57a8d3f324be4e313df3abaed8faa70f01c1e0cbe823b60e07050",
+      "bca67d9c96b2620e5e3b76dd336fa61b53b3a9d8e1c86bb1ad6996837c93f737",
+      "c63aec99b38b274c0209126096f1288907bcd5396e97e0e436e65988bd1f3ea2",
+      "c99f722e592ad8d22f6ae9f8241b54d5d07ece5e23ffcd22a0ccbbbdb30901df",
+      "cb9e61adde4751b2c0be98a44838a3fb28b73c06b07e185b55bac57004581174",
+      "f02e6334315a717ce81ace60036991d39d517297af4c881c033eaf3275c573c7",
+      "f732f6e9195d3f34f1a3c909661a14013ab6ebb0cd66b27012772367125378b7"
+    ],
+    "shell_names": [
+      "02667d53dc2e4834c14322f9d62275200f1113855d1a5e17e89e8c944fba53bf",
+      "0cd71a738d6112d847a0851e0a4f286ace408befa1496ae53d49cfb64b24aad1",
+      "1563b5221262abcfc07ca5bf0efe8095a0032ac7a31bb99db6550994312ae0f3",
+      "15ff28b78ae69ab9f7d4e5733dd5e77149a00bd8cf7ac86cb130cf63303f238d",
+      "19e26cab78dac595dfe1c900c80e9e20439af04007001d8dc90acc4ba5611a71",
+      "206db9190512862bd16abb97141bc3330f16484e678903601ef252222c6396dc",
+      "2d270129d1e57979db88589231ca74d1a88db49da55c5f32528dc6e55cfdff1b",
+      "3a2faae70804610d51ae4f9ae9008e8689500c92d47d4c58befe515dc2a7b379",
+      "4a98be219222ddc4fa1f39afd7042417bc1d3c42159bf3bb2ba0045e40441e31",
+      "4c86faca86ddfa92291711117913c4872ad5276de24cb3afe9127851bcc2e49c",
+      "4df49d7ba4f66eca0650d19ced9e7c80779d95a72949db1f092852ebeb3dccf4",
+      "56d6841f7bed39ccd00e7b664dfff983b9af737cca57e1abd17ac8feff6d776c",
+      "56d73f6b0dd86cb791f5304e21de8c8ddc7446ee72b6ace5024b6029fce31af6",
+      "64cfc862dd4ee19a647bc09d4de6ab53e6b77399bb9ab0aa709ad80d5e43eb22",
+      "66d2d77dc691744d42b730c6198c7be7f315c25ef59ea47eab846fc1dd2eed9e",
+      "6c54420a244e8dedf2a830a447a0543fa50b2fa834b4ee9dc6a418fbd5754170",
+      "7d4a44f03361c8ed5aaf28be9ec5730e397d0fcdedfbe91c953e4cbec6352e9f",
+      "83880509d0095863ce15d9e84e8d2ee50c7941e3390b4ec68eb08db7816a904b",
+      "8668a72fab56e2a2c9df9a0a3218a53ed49f19579193947a32cca7c427d4fbbf",
+      "904f0033618c66b1f83bf2e7bfbea2621515a6bf0b78b085ae3e2298ee405f29",
+      "91cce9ee66ad32ef9173907f768d3a7a702884da7d3f136edba284fdff37cdbf",
+      "92904e3a618f5babb509ddfc8b13770791448cfef0917ababf443672a97fe8ab",
+      "92fc4a95a29d181d748d812e6dde0d27e5ecb28a67ee9475d11e472b01911f64",
+      "9f707734d8a9cc1973b62b873405b26effdf691776f2adc3960d7da165feee64",
+      "a1b31f7b841095bbb173afb46ccff9c0188347f49e145573225fdd4db01def04",
+      "af2239854bedbe40ac01e6203d92c21019d64b4435d21fcae308c39097ab8c89",
+      "c774ab36bb15f10af551a40105e5ee86b829f850235429901617e2e9c5d9d52f",
+      "c8e807bef3c0318488ba86ab400932d85f9a3ac96296aaf5bd8cced633378235",
+      "ce1bf9dad970d5a9e9a367f367feb1b55ea9a00c5e36c99344b7674bb7faf999",
+      "cf4aa936832e2e0675d039bf761f65cb2a663a1f015b8a2cd403f077c9264344",
+      "d84ea9a2bd70a7b4486bbf80f5d552f67b5112b280a7018a35359eb247408cd3",
+      "e0b2bab4583be1e8d2f9867d226014160a52a4ce94ec5279a6a2b92d9ebc422f",
+      "e3f366c2ba6a43ea76671356cc7da3097e2d36b424acb3e4058a482d6c1771c3",
+      "e8f76da11e9d60fbcc93669a7dbb8380c5755759e2382d347ec8e14da395e11a",
+      "ec9565f13ca0e0c0f79d60aa302d8ad2ecd05c21c1e26df3fbcb7ad436f5498f",
+      "ee85348ff9110844ff352992fa09650831f058d12d1ee3dd9fa139ad51df6ad5",
+      "fb7845b54f59275e3a64a15335d7bc4f94a97270f09fc3f0e97c3df40f57ed33",
+      "fd4e9c2db8eb2ac5d5ca8a62ad3554888985abfbc8df643b6a55c2b0a5d93038",
+      "fd814705ce8f5342fd0187426a6001883fc419226990c73b8fd1a0816579d19c"
+    ]
+  },
+  "notes": "Digests of the exact-token entries in signatures.json, for use when that file cannot be fetched. No signature appears here and nothing here can be decoded back into one. The plugin hashes candidate tokens out of the file it is scanning and tests membership, so it never needs the plaintext. Entries that are substrings rather than whole tokens are deliberately absent: see build-hashes.py.",
+  "schema": 1
+}
