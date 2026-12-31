@@ -56,6 +56,33 @@ If no list has ever been fetched the scan reports **"not scanned — signatures
 unavailable"**, never "clean". A security check that fails silently is worse
 than one that is absent, because you would believe it.
 
+## signatures.json.sig — signing the feed
+
+From GTP Security 3.206.0 the plugin fetches `signatures.json.sig` alongside
+the feed and **refuses the feed entirely** if it does not verify against a key
+in `GTP_Security_Own_Plugins::KEYS`. Nothing authenticated this file before
+that; it was trusted on the strength of HTTPS.
+
+Refusing is safe because 3.205.0 gave the plugin the offline digest set to
+fall back on, so a rejected feed costs sensitivity rather than all detection.
+
+**That cuts both ways. Until the `.sig` is published, every site on 3.206.0 or
+later runs on the offline set alone — sign and push before rolling the plugin
+out.**
+
+```sh
+./sign.sh                       # uses ~/.ssh/id_ed25519
+./sign.sh ~/.ssh/gtp_signing    # or name the key
+```
+
+The script regenerates `hashes.json` first so the digests match what is being
+signed, then verifies its own output before telling you to push — a wrong key
+or namespace is caught locally rather than by 175 client sites.
+
+The namespace is `gtp-signatures`, not `manifest`. SSHSIG carries a namespace
+so that a signature made for one purpose cannot be accepted for another, even
+on the same key, and the plugin asks for each by name.
+
 ## hashes.json — the offline fallback
 
 The plugin fetches `signatures.json` live on every scan and keeps no copy. A
